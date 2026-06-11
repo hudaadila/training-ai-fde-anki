@@ -1,12 +1,20 @@
 # AI Anki
 
+<<<<<<< HEAD
 test 123
+=======
+Thank you Dhania
+>>>>>>> Second-branch
 This is the **Week 1 training repo** for the [AI Forward Deployed Engineer (FDE)
 Training](https://akmalakhpah.github.io/training-ai-fde/) — a 12-week course on
 taking AI features from coursework to production. The course site is where the full
 curriculum, schedule, and the complete Week 1 brief and assessment live.
 
+<<<<<<< HEAD
 huda testing
+=======
+treasure won
+>>>>>>> Second-branch
 
 ## What AI Anki is
 
