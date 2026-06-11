@@ -6,6 +6,8 @@ Training](https://akmalakhpah.github.io/training-ai-fde/) — a 12-week course o
 taking AI features from coursework to production. The course site is where the full
 curriculum, schedule, and the complete Week 1 brief and assessment live.
 
+huda testing
+
 ## What AI Anki is
 
 AI Anki is a small [FastAPI](https://fastapi.tiangolo.com/) flashcard study app with
